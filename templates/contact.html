@@ -1,42 +1,40 @@
-{% load static %}
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Contact | husnaincodes</title>
-  <!-- Bootstrap CSS -->
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link rel="stylesheet" href="{% static 'style4.css' %}">
-</head>
-<body>
+{% extends 'base.html' %}
+{% block title %}Velvet Table | Reserve{% endblock %}
 
-  {% include 'navbar.html' %}
-
-  <!-- === Contact Section === -->
-  <section class="contact-section">
-    <div class="contact-container">
-      <h1>Contact <span>Me</span></h1>
-      <p>Got a question or want to work together? Drop a message below </p>
-
-      <form class="contact-form" method="post">
-        {% csrf_token %}
-        <input type="text" name="name" placeholder="Your Name" required>
-        <input type="email" name="email" placeholder="Your Email" required>
-        <textarea name="message" rows="5" placeholder="Your Message..." required></textarea>
-        <button type="submit">Send Message</button>
-      </form>
-
-      <div class="contact-info">
-        <h3>Other ways to connect</h3>
-        <p>Email: <a href="mailto:Husnain.tayab@hotmail.com">Husnain.tayab@hotmail.com</a></p>
-        <p>GitHub: <a href="https://github.com/husnaincodes" target="_blank">github.com/husnaincodes</a></p>
-        <p>Location: Lahore, Pakistan 🇵🇰</p>
+{% block body %}
+<section class="page-hero">
+  <div class="container">
+    <div class="row g-5 align-items-center">
+      <div class="col-lg-6 reveal">
+        <p class="eyebrow">Reserve Your Evening</p>
+        <h1>Book a table for a spectacular night.</h1>
+        <p class="hero-copy">Whether it is an intimate dinner or a celebration with friends, we will make the evening feel elevated from the first sip to the last bite.</p>
+        <div class="contact-card">
+          <h3>Visit us</h3>
+          <p>47 Aurora Avenue<br>Lahore, Pakistan</p>
+          <p>Open daily • 5pm – 11pm</p>
+          <p>Email: reservations@velvettable.com</p>
+        </div>
+      </div>
+      <div class="col-lg-6 reveal">
+        <form class="contact-form" method="post">
+          {% csrf_token %}
+          <div class="mb-3">
+            <label class="form-label">Name</label>
+            <input type="text" name="name" class="form-control" placeholder="Your name" required>
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Email</label>
+            <input type="email" name="email" class="form-control" placeholder="Your email" required>
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Message</label>
+            <textarea name="message" rows="5" class="form-control" placeholder="Tell us about your evening" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-gold w-100">Request Reservation</button>
+        </form>
       </div>
     </div>
-  </section>
-
-  <!-- Bootstrap JS -->
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-</body>
-</html>
+  </div>
+</section>
+{% endblock %}

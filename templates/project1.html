@@ -1,33 +1,87 @@
-{% load static %}
-<!DOCTYPE html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>husnaincodes | Home</title>
+{% extends 'base.html' %}
+{% block title %}Velvet Table | Fine Dining{% endblock %}
 
-    <!-- Bootstrap CSS -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-
-    <!-- Custom CSS -->
-    <link rel="stylesheet" href="{% static 'style.css' %}">
-  </head>
-
-  <body>
-    <!-- === Navbar === -->
-    {% include 'navbar.html' %}
-    
-    
-
-    <!-- === Hero Section === -->
-    <section class="hero-section">
-      <div class="hero-content">
-        <h1 class="typing-text"><span class="site-name"> <h1 style="color: black;"> Welcome to husnaincodes</h1></h1>
-        <p class="fade-slide-delay"><p style="color: black;">Your learning journey starts here 🚀</p>
+{% block body %}
+<section class="hero-section">
+  <div class="container hero-content">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-7 reveal">
+        <span class="hero-badge">Luxury Dining • Fine Wine • Candlelight</span>
+        <h1>Where every plate feels like a celebration.</h1>
+        <p class="hero-copy">Step into a polished culinary escape with signature tasting menus, rare ingredients, and a service experience worthy of your finest evenings.</p>
+        <div class="hero-actions">
+          <a class="btn btn-gold" href="{% url 'Contact' %}">Reserve a Table</a>
+          <a class="btn btn-outline" href="{% url 'Projects' %}">Explore the Menu</a>
+        </div>
+        <div class="hero-highlights">
+          <span>Chef’s Tasting</span>
+          <span>Live Jazz Nights</span>
+          <span>Private Dining</span>
+        </div>
       </div>
-    </section>
+      <div class="col-lg-5 reveal">
+        <div class="hero-card">
+          <p class="card-label">Tonight’s Signature</p>
+          <h3>Truffle Filet &amp; Velvet Sauce</h3>
+          <p>Seared to perfection with smoked shallots, butter-poached vegetables, and a bold red reduction.</p>
+          <div class="card-meta">
+            <span>7 Course Tasting</span>
+            <span>$145</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
 
-    <!-- Bootstrap JS -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-  </body>
-</html>
+<section class="section">
+  <div class="container">
+    <div class="section-heading reveal">
+      <p class="eyebrow">Signature Experience</p>
+      <h2>An evening designed around indulgence.</h2>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-4 reveal">
+        <div class="info-card">
+          <div class="icon">🍷</div>
+          <h3>Curated Pairings</h3>
+          <p>Rare vintages and house-crafted cocktails matched to each course.</p>
+        </div>
+      </div>
+      <div class="col-md-4 reveal">
+        <div class="info-card">
+          <div class="icon">🥂</div>
+          <h3>Elegant Atmosphere</h3>
+          <p>Soft lighting, sculptural interiors, and polished service from arrival to dessert.</p>
+        </div>
+      </div>
+      <div class="col-md-4 reveal">
+        <div class="info-card">
+          <div class="icon">🍽️</div>
+          <h3>Chef’s Theatre</h3>
+          <p>Watch each plate come alive in our open kitchen with seasonal artistry.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-dark">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6 reveal">
+        <p class="eyebrow">A Taste Beyond Ordinary</p>
+        <h2>Crafted with precision, served with drama.</h2>
+        <p class="text-muted">From hand-selected seafood to the finest wagyu, every detail is balanced with luxury, warmth, and bold flavors.</p>
+      </div>
+      <div class="col-lg-6 reveal">
+        <div class="statement-card">
+          <h3>Open for dinner from 5 PM</h3>
+          <p>Reserve your table for unforgettable evenings of indulgence.</p>
+          <a class="btn btn-gold" href="{% url 'Contact' %}">Book now</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}
