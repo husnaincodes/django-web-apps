@@ -27,11 +27,32 @@
             <label class="form-label">Email</label>
             <input type="email" name="email" class="form-control" placeholder="Your email" required>
           </div>
+          <div class="row">
+            <div class="col-md-6 mb-3">
+              <label class="form-label">Guests</label>
+              <select class="form-select" name="guests">
+                <option>2 guests</option>
+                <option>4 guests</option>
+                <option>6 guests</option>
+                <option>8+ guests</option>
+              </select>
+            </div>
+            <div class="col-md-6 mb-3">
+              <label class="form-label">Occasion</label>
+              <select class="form-select" name="occasion">
+                <option>Date Night</option>
+                <option>Birthday</option>
+                <option>Corporate Dinner</option>
+                <option>Anniversary</option>
+              </select>
+            </div>
+          </div>
           <div class="mb-3">
             <label class="form-label">Message</label>
             <textarea name="message" rows="5" class="form-control" placeholder="Tell us about your evening" required></textarea>
           </div>
-          <button type="submit" class="btn btn-gold w-100">Request Reservation</button>
+          <p class="reservation-note">We usually confirm reservations within 30 minutes during service hours.</p>
+          <button type="submit" class="btn btn-gold w-100" data-loading-button="Sending Request...">Request Reservation</button>
         </form>
       </div>
     </div>

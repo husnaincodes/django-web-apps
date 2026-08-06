@@ -32,11 +32,15 @@
         </div>
         <div class="mb-3">
           <label class="form-label">Password</label>
-          <input type="password" name="password" class="form-control" placeholder="Enter password" required>
+          <div class="password-wrap">
+            <input type="password" name="password" id="passwordField" class="form-control" placeholder="Enter password" required>
+            <button type="button" class="password-toggle" data-toggle-password="#passwordField">Show</button>
+          </div>
         </div>
-        <button type="submit" class="btn btn-gold w-100">Sign In</button>
+        <button type="submit" class="btn btn-gold w-100" data-loading-button="Signing In...">Sign In</button>
       </form>
     </div>
   </div>
+  <script src="{% static 'restaurant.js' %}"></script>
 </body>
 </html>
