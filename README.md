@@ -212,11 +212,11 @@ This project is licensed under the MIT License.
 
 **Husnain Tayab**
 
-- GitHub: https://github.com/yourusername
-- LinkedIn: your-linkedin-profile
+GitHub: [husnaincodes](https://www.github.com/husnaincodes)
+LinkedIn: [Husnain Tayab](https://www.linkedin.com/in/husnaintayab)
 
 ---
 
 ## Support
 
-If you like this project, please  the repository.
+If you like this project, please star the repository.
